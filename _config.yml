@@ -9,6 +9,7 @@ location: "Budapest"
 email: "aminou@aminouadamou.com"                                # "Contact me" button
 linkedin: "https://www.linkedin.com/in/aminouad"   #
 cv_url: ""
+photo: ""                                               # optional: e.g. "assets/photo.jpg" (square image); leave empty to show initials
 last_updated: "December 2026"                           # shown in the "Learning in public" badge
 
 # ---- Site settings (no need to touch) ----

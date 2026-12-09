@@ -1,8 +1,9 @@
 {%- assign cv_file = site.static_files | where: "name", "cv.pdf" | first -%}
+{%- assign cv_label = include.label | default: "View my CV" -%}
 {%- if site.cv_url and site.cv_url != "" -%}
-<a class="btn btn-primary" href="{{ site.cv_url }}" target="_blank" rel="noopener">View my CV <span aria-hidden="true">↗</span></a>
+<a class="btn btn-primary {{ include.size }}" href="{{ site.cv_url }}" target="_blank" rel="noopener">{{ cv_label }} <span aria-hidden="true">↗</span></a>
 {%- elsif cv_file -%}
-<a class="btn btn-primary" href="assets/cv.pdf" target="_blank" rel="noopener">View my CV <span aria-hidden="true">↗</span></a>
+<a class="btn btn-primary {{ include.size }}" href="assets/cv.pdf" target="_blank" rel="noopener">{{ cv_label }} <span aria-hidden="true">↗</span></a>
 {%- else -%}
-<span class="btn btn-primary is-disabled" title="CV link coming soon">CV coming soon</span>
+<span class="btn btn-primary is-disabled {{ include.size }}" title="CV link coming soon">CV coming soon</span>
 {%- endif -%}
