@@ -8,10 +8,10 @@
   detail: EU AI Act, NIST AI RMF, ISO/IEC 42001
   status: done
 
-- area: IT, operational & third-party risk (GRC)
+- area: Model deployment, operational & third-party risk
   detail: Control frameworks, vendor risk, audit practice
   status: in-progress
 
 - area: Technical AI safety literacy
-  detail: Alignment, evaluations, interpretability, at a working-knowledge level
+  detail: Alignment, evaluations, interpretability
   status: planned
