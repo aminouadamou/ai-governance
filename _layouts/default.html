@@ -17,18 +17,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   {%- assign name_parts = site.name | split: " " %}
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="./"><b>{{ name_parts.first }}</b>{{ site.name | remove_first: name_parts.first }}</a>
+      <a class="brand" href="{{ '/' | relative_url }}"><b>{{ name_parts.first }}</b>{{ site.name | remove_first: name_parts.first }}</a>
       <nav class="nav" aria-label="Main">
-        <a href="./" {% if page.nav == "home" %}aria-current="page"{% endif %}>About</a>
-        <a href="research.html" {% if page.nav == "research" %}aria-current="page"{% endif %}>Research</a>
-        <a href="journal.html" {% if page.nav == "journal" %}aria-current="page"{% endif %}>Journal</a>
+        <a href="{{ '/' | relative_url }}" {% if page.nav == "home" %}aria-current="page"{% endif %}>About</a>
+        <a href="{{ '/research.html' | relative_url }}" {% if page.nav == "research" %}aria-current="page"{% endif %}>Research</a>
+        <a href="{{ '/blog.html' | relative_url }}" {% if page.nav == "blog" or page.collection == "blog" %}aria-current="page"{% endif %}>Blog</a>
+        <a href="{{ '/journal.html' | relative_url }}" {% if page.nav == "journal" %}aria-current="page"{% endif %}>Journal</a>
         <span class="nav-actions">
           <a class="btn btn-sm" href="mailto:{{ site.email }}">Contact</a>
           {% include cv-button.html size="btn-sm" label="CV" %}

@@ -159,6 +159,24 @@ a:hover { text-decoration: underline; }
 .entry-body p { font-size: .99rem; }
 .text-link { color: var(--accent); font-weight: 500; }
 
+/* ---------- Blog ---------- */
+.blog-list { display: grid; gap: 1rem; }
+.blog-card { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1.2rem; align-items: start; }
+.blog-card time { color: var(--muted); font-size: .92rem; padding-top: .15rem; }
+.blog-card h2 { margin-bottom: .35rem; }
+.blog-card h2 a { color: var(--ink); }
+.blog-card h2 a:hover { color: var(--accent); }
+.blog-card p { color: var(--muted); }
+.blog-card .text-link { display: inline-block; margin-top: .15rem; }
+.post-head { max-width: 760px; }
+.post-head h1 { max-width: 24ch; }
+.post-meta { display: flex; gap: .7rem; align-items: center; color: var(--muted); font-size: .92rem; margin-bottom: 1.2rem; }
+.post-body { max-width: 70ch; }
+.post-body h2 { margin-top: 2rem; }
+.post-body p, .post-body li { font-size: 1.02rem; }
+.post-body blockquote { margin: 1.5rem 0; padding: 1rem 1.25rem; border-left: 3px solid var(--accent); background: var(--accent-soft); }
+.post-footer { max-width: 70ch; border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1.5rem; }
+
 /* ---------- Footer (al-folio) ---------- */
 .site-footer { border-top: 1px solid var(--line); margin-top: 3rem; padding: 2rem 0 2.5rem; font-size: .9rem; color: var(--muted); text-align: center; }
 .site-footer p { margin: 0 0 .3rem; }
@@ -182,6 +200,7 @@ a:hover { text-decoration: underline; }
   .nav-actions .btn:not(.btn-primary) { display: none; }
   .news th { width: 6.5rem; white-space: normal; }
   .about-text { padding: 1.4rem; }
+  .blog-card { grid-template-columns: 1fr; gap: .3rem; }
 }
 
 /* ---------- Print ---------- */

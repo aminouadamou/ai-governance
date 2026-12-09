@@ -3,7 +3,7 @@
 {%- if site.cv_url and site.cv_url != "" -%}
 <a class="btn btn-primary {{ include.size }}" href="{{ site.cv_url }}" target="_blank" rel="noopener">{{ cv_label }} <span aria-hidden="true">↗</span></a>
 {%- elsif cv_file -%}
-<a class="btn btn-primary {{ include.size }}" href="assets/cv.pdf" target="_blank" rel="noopener">{{ cv_label }} <span aria-hidden="true">↗</span></a>
+<a class="btn btn-primary {{ include.size }}" href="{{ '/assets/cv.pdf' | relative_url }}" target="_blank" rel="noopener">{{ cv_label }} <span aria-hidden="true">↗</span></a>
 {%- else -%}
 <span class="btn btn-primary is-disabled {{ include.size }}" title="CV link coming soon">CV coming soon</span>
 {%- endif -%}
