@@ -1,0 +1,17 @@
+# Learning roadmap.
+#   status: planned | in-progress | done
+- area: AI governance & policy foundations
+  detail: Key actors, institutions and live policy debates
+  status: done
+
+- area: AI risk-management standards
+  detail: EU AI Act, NIST AI RMF, ISO/IEC 42001
+  status: done
+
+- area: IT, operational & third-party risk (GRC)
+  detail: Control frameworks, vendor risk, audit practice
+  status: in-progress
+
+- area: Technical AI safety literacy
+  detail: Alignment, evaluations, interpretability, at a working-knowledge level
+  status: planned

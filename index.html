@@ -1,0 +1,100 @@
+---
+layout: default
+nav: home
+---
+<section class="hero wrap">
+  <div class="hero-main">
+    <p class="badge"><span class="dot" aria-hidden="true"></span>Learning in public · updated {{ site.last_updated }}</p>
+    <h1>Connecting regulation, risk and policy expertise to <em>AI governance</em>.</h1>
+    <p class="lede">My work sits at the intersection of regulation, risk and international affairs. My background combines law (LL.B.) and international studies, and I currently work as a financial analyst across compliance, risk and data reviews. My goal is to help build governance and risk-management practice that makes advanced AI systems accountable, auditable and safe.</p>
+    <div class="actions">
+      {% include cv-button.html %}
+      <a class="btn" href="mailto:{{ site.email }}">Contact me</a>
+      <a class="btn btn-ghost" href="journal.html">Learning journal →</a>
+    </div>
+  </div>
+  <aside class="now card" aria-labelledby="now-h">
+    <h2 id="now-h" class="eyebrow">Where I am now</h2>
+    <ul>
+      {%- for item in site.data.now %}
+      <li>{{ item }}</li>
+      {%- endfor %}
+    </ul>
+  </aside>
+</section>
+
+<section class="wrap section" aria-labelledby="bring-h">
+  <div class="section-head">
+    <p class="eyebrow">01</p>
+    <h2 id="bring-h">What I bring</h2>
+  </div>
+  <div class="grid-2">
+    <div class="card skill">
+      <h3>Regulation &amp; compliance</h3>
+      <p>Legal training plus hands-on compliance and data reviews of structured notes: reading dense documentation, validating it against requirements, and keeping outputs audit-ready.</p>
+    </div>
+    <div class="card skill">
+      <h3>Risk analysis</h3>
+      <p>Credit-risk modelling, forecasting and data validation in a multinational firm, turning uncertain information into decisions under deadlines.</p>
+    </div>
+    <div class="card skill">
+      <h3>Data &amp; AI systems</h3>
+      <p>Python, SQL and Databricks, with Databricks certifications in Data Engineering and Generative AI Engineering, so I can work alongside the engineers whose systems are being governed.</p>
+    </div>
+    <div class="card skill">
+      <h3>Global policy perspective</h3>
+      <p>French and English, years in international teams, and research on security in the Sahel, which shapes my attention to who bears the risks of AI.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" aria-labelledby="int-h">
+  <div class="section-head">
+    <p class="eyebrow">02</p>
+    <h2 id="int-h">Focus areas</h2>
+  </div>
+  <ol class="interests">
+    <li><span>AI risk-management frameworks and assurance</span><small>EU AI Act · NIST AI RMF · ISO/IEC 42001</small></li>
+    <li><span>Third-party and supply-chain risk in AI systems</span><small>Vendor risk · model providers · audit</small></li>
+    <li><span>Governance of compute and energy for frontier AI</span><small>Linked to my current research</small></li>
+    <li><span>Safety frameworks and evaluations for frontier AI</span><small>Frontier safety policies · model evaluations · incident reporting</small></li>
+    <li><span>How AI risks and benefits are distributed across countries</span><small>Including the Global South</small></li>
+  </ol>
+</section>
+
+<section class="wrap section" aria-labelledby="exp-h">
+  <div class="section-head">
+    <p class="eyebrow">03</p>
+    <h2 id="exp-h">Experience</h2>
+  </div>
+  <div class="timeline">
+    <div class="tl-row">
+      <p class="tl-date">2025 – present</p>
+      <div><h3>Financial Analyst · TCS, Budapest</h3><p>Compliance reviews of structured notes, credit assessments and financial forecasting for due diligence and investment decisions.</p></div>
+    </div>
+    <div class="tl-row">
+      <p class="tl-date">2021 – 2024</p>
+      <div><h3>IT Analyst · Tech Mahindra, Budapest</h3><p>Standardised SOPs and control checklists, data-governance protocols and multilingual stakeholder coordination under strict SLAs.</p></div>
+    </div>
+    <div class="tl-row">
+      <p class="tl-date">2021</p>
+      <div><h3>MA International Affairs · University of Szeged</h3></div>
+    </div>
+    <div class="tl-row">
+      <p class="tl-date">2018</p>
+      <div><h3>Bachelor of Law · Université de Tahoua</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" aria-labelledby="latest-h">
+  <div class="section-head">
+    <p class="eyebrow">04</p>
+    <h2 id="latest-h">Latest from my learning journal</h2>
+  </div>
+  {%- assign entries = site.journal | sort: "date" | reverse -%}
+  {%- for entry in entries limit: 2 %}
+    {% include entry.html entry=entry %}
+  {%- endfor %}
+  <p><a class="text-link" href="journal.html">See the full journal, credentials and roadmap →</a></p>
+</section>

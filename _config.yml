@@ -1,0 +1,25 @@
+# ============================================================
+#  PERSONAL DETAILS:
+# ============================================================
+name: "Aminou Adamou"
+headline: "AI Governance, Risk & Safety"
+tagline: "Policy · Regulation · Frontier AI"
+url: "https://aminouadamou.com"                           # your custom domain (no trailing slash)
+location: "Budapest"
+email: "aminou@aminouadamou.com"                                # "Contact me" button
+linkedin: "https://www.linkedin.com/in/aminouad"   #
+cv_url: ""
+last_updated: "December 2026"                           # shown in the "Learning in public" badge
+
+# ---- Site settings (no need to touch) ----
+title: "Aminou Adamou · AI Governance, Risk & Safety"
+description: "AI governance, risk and safety: research, experience and a public learning journal."
+lang: en
+markdown: kramdown
+collections:
+  journal:
+    output: false
+exclude:
+  - README.md
+  - LICENSE
+  - templates

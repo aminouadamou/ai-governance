@@ -1,0 +1,13 @@
+<article class="entry">
+  <div class="entry-meta">
+    <time datetime="{{ include.entry.date | date: '%Y-%m-%d' }}">{{ include.entry.date | date: "%B %Y" }}</time>
+    {%- if include.entry.kind %}<span class="kind">{{ include.entry.kind }}</span>{% endif %}
+  </div>
+  <div class="entry-body">
+    <h3>{{ include.entry.title }}</h3>
+    {{ include.entry.content | markdownify }}
+    {%- if include.entry.link %}
+    <p><a class="text-link" href="{{ include.entry.link }}" target="_blank" rel="noopener">{{ include.entry.link_label | default: "View evidence" }} ↗</a></p>
+    {%- endif %}
+  </div>
+</article>
