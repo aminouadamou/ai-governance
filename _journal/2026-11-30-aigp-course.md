@@ -12,4 +12,4 @@ link_label: View certificate           # "View certificate"
 
 **How it connects to AI governance:** It equips me to translate global regulations and risk standards into practical governance structures, stakeholder workflows, and compliance decisions when deploying AI systems.
 
-**Next:** Apply these principles to an active AI use case by mapping regulatory obligations, risk controls, and oversight checkpoints across its development and deployment lifecycle.
+**Next:** Apply these principles to an active use case by mapping regulatory obligations, risk controls, and oversight checkpoints across development and deployment lifecycle.
