@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The intersection of AI governance and its infrastructure"
-date: 2026-12
+date: "2026-12-09"
 category: AI infrastructure
 read_time: 
 excerpt: ""
