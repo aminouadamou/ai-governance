@@ -6,7 +6,11 @@ link:                  # certificate or project URL
 link_label:            # text for the link, e.g. "View certificate"
 ---
 
+<<<<<<< HEAD
 **What I did:** One sentences on what I studied or built.
+=======
+**What I did:** One or two sentences on what I studied or built.
+>>>>>>> 2ba0cf4 (Publish profile site)
 
 **Key takeaway:** The most important thing I learned.
 

@@ -1,6 +1,12 @@
+<<<<<<< HEAD
 <article class="entry" id="{{ include.entry.title | slugify }}">
   <div class="entry-meta">
     <time datetime="{{ include.entry.date | date: '%Y-%m-%d' }}">{{ include.entry.date | date: "%b %-d, %Y" }}</time>
+=======
+<article class="entry">
+  <div class="entry-meta">
+    <time datetime="{{ include.entry.date | date: '%Y-%m-%d' }}">{{ include.entry.date | date: "%B %Y" }}</time>
+>>>>>>> 2ba0cf4 (Publish profile site)
     {%- if include.entry.kind %}<span class="kind">{{ include.entry.kind }}</span>{% endif %}
   </div>
   <div class="entry-body">
