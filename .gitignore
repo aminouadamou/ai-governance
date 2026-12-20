@@ -1,0 +1,9 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

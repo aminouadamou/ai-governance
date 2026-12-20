@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="post">
+  <a class="more" href="{{ '/blog.html' | relative_url }}">← All writing</a>
+  <p class="kicker">{{ page.kind | escape }} <span>·</span> <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.series %}<p class="details">{{ page.series | escape }}{% if page.part %} · Part {{ page.part }}{% endif %}</p>{% endif %}
+  <div class="prose">{{ content }}</div>
+</article>

@@ -1,0 +1,20 @@
+title: Aminou Adamou
+headline: "AI governance, risk & political economy"
+description: "Writing and research by Aminou Adamou on frontier AI, accountability and political economy, alongside his work in financial analysis and compliance."
+url: https://aminouadamou.com
+baseurl: ""
+email: aminou@aminouadamou.com
+linkedin: https://www.linkedin.com/in/aminouad
+substack: https://aaminou.substack.com
+collections:
+  links:
+    output: false
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:title/
+      kind: Short post
+exclude: [README.md, vendor, Gemfile, Gemfile.lock]

@@ -1,0 +1,2 @@
+{% assign external = site.links | where_exp: "entry", "entry.external_url contains 'https://'" %}
+{% assign writing = site.posts | concat: external | sort: 'date' | reverse %}
