@@ -6,12 +6,12 @@ layout: default
 {% if lead %}
 <section class="feature{% unless lead.art %} plain{% endunless %}" aria-labelledby="latest">
   <div>
-    <p class="kicker">Latest {{ lead.kind | downcase | escape }} <span>·</span> <time datetime="{{ lead.date | date: '%Y-%m-%d' }}">{{ lead.date | date: '%-d %b %Y' }}</time></p>
+    <p class="kicker">Latest <span>·</span> <time datetime="{{ lead.date | date: '%Y-%m-%d' }}">{{ lead.date | date: '%-d %b %Y' }}</time></p>
     <h1 id="latest">{{ lead.title | escape }}</h1>
     <p class="summary">{{ lead.description | escape }}</p>
     <div class="actions">
-      {% if lead.external_url %}<a class="button" href="{{ lead.external_url | escape }}">Read on {{ lead.source | default: "the publisher’s site" | escape }} <span aria-hidden="true">↗</span></a>{% else %}<a class="button" href="{{ lead.url | relative_url }}">Read {{ lead.kind | downcase | escape }} →</a>{% endif %}
-      <a class="more" href="{{ '/blog.html' | relative_url }}">All writing →</a>
+      {% if lead.external_url %}<a class="button" href="{{ lead.external_url | escape }}" target="_blank" rel="noopener noreferrer">Read on {{ lead.source | default: "the publisher’s site" | escape }} <span aria-hidden="true">↗</span></a>{% else %}<a class="button" href="{{ lead.url | relative_url }}">Read {{ lead.kind | downcase | escape }} →</a>{% endif %}
+      <a class="more" href="{{ '/blog.html' | relative_url }}">All essays →</a>
     </div>
   </div>
   {% if lead.art %}<img class="cover" src="{{ lead.art | relative_url }}" width="560" height="460" alt="">{% endif %}
@@ -20,13 +20,13 @@ layout: default
 
 {% if writing.size > 1 %}
 <section class="block" aria-labelledby="recent">
-  <h2 id="recent">More writing</h2>
+  <h2 id="recent">More essays</h2>
   <div>{% for piece in writing offset:1 limit:2 %}{% include item.html entry=piece %}{% endfor %}</div>
 </section>
 {% endif %}
 
-<section class="block" id="work" aria-labelledby="work-title">
-  <h2 id="work-title">Selected work</h2>
+<section class="block" id="research" aria-labelledby="research-title">
+  <h2 id="research-title">Research</h2>
   <div id="experience">
     <article class="entry">
       <div class="meta">Financial analyst<span>2025 – present</span></div>

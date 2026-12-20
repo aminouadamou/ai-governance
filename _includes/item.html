@@ -2,7 +2,7 @@
 <article class="entry">
   <div class="meta">{{ entry.kind | escape }}<time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%-d %b %Y' }}</time>{% if entry.category %}<span>{{ entry.category | escape }}</span>{% endif %}</div>
   <div>
-    <h3><a href="{% if entry.external_url %}{{ entry.external_url | escape }}{% else %}{{ entry.url | relative_url }}{% endif %}">{{ entry.title | escape }} <span aria-hidden="true">{% if entry.external_url %}↗{% else %}→{% endif %}</span></a></h3>
+    <h3><a href="{% if entry.external_url %}{{ entry.external_url | escape }}{% else %}{{ entry.url | relative_url }}{% endif %}"{% if entry.external_url %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ entry.title | escape }} <span aria-hidden="true">{% if entry.external_url %}↗{% else %}→{% endif %}</span></a></h3>
     {% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}
     {% if entry.series or entry.source %}<p class="details">{% if entry.series %}{{ entry.series | escape }}{% if entry.part %} · Part {{ entry.part }}{% endif %}{% endif %}{% if entry.series and entry.source %} · {% endif %}{{ entry.source | escape }}</p>{% endif %}
   </div>

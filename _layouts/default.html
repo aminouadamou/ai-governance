@@ -25,8 +25,8 @@
       <span>{{ site.title }}<small>{{ site.headline | escape }}</small></span>
     </a>
     <nav aria-label="Main">
-      <a href="{{ '/blog.html' | relative_url }}"{% if page.url == '/blog.html' %} aria-current="page"{% endif %}>Writing</a>
-      <a href="{{ '/' | relative_url }}#work">Work</a>
+      <a href="{{ '/blog.html' | relative_url }}"{% if page.url == '/blog.html' %} aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/' | relative_url }}#research">Research</a>
       <a href="{{ '/' | relative_url }}#about">About</a>
       <a class="cv" href="{{ '/assets/cv.pdf' | relative_url }}" aria-label="CV (PDF)">CV <span aria-hidden="true">↗</span></a>
     </nav>
@@ -35,9 +35,9 @@
     {{ content }}
   </main>
   <footer class="wrap" id="contact">
-    <a href="mailto:{{ site.email }}">{{ site.email }}</a>
-    <a href="{{ site.linkedin }}">LinkedIn ↗</a>
-    <a href="{{ site.substack }}">Substack ↗</a>
+    <a href="mailto:{{ site.email }}" title="{{ site.email }}">Contact</a>
+    <a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    <a href="{{ site.substack }}" target="_blank" rel="noopener noreferrer">Substack ↗</a>
   </footer>
 </body>
 </html>
