@@ -65,6 +65,8 @@ nav a { padding-block: .45rem }
 .bio p + p { margin-top: 1rem }
 footer { border-top: 1px solid var(--line); padding-block: 2rem 3.5rem; flex-wrap: wrap }
 footer a:first-child { margin-right: auto }
+.updated { color: var(--muted); font-size: .92rem; font-weight: 400 }
+.updated time { color: var(--accent); font-weight: 500 }
 .archive-head, .page-title { padding-block: 4rem; gap: 1rem; flex-wrap: wrap }
 .post { max-width: 44rem; margin: 3rem auto 5rem }
 .post .kicker { margin-top: 3rem }

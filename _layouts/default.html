@@ -38,6 +38,7 @@
     <a href="mailto:{{ site.email }}" title="{{ site.email }}">Contact</a>
     <a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
     <a href="{{ site.substack }}" target="_blank" rel="noopener noreferrer">Substack ↗</a>
+    <span class="updated">Last updated <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: '%-d %b %Y' }}</time></span>
   </footer>
 </body>
 </html>
