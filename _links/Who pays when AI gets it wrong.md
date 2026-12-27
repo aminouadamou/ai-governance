@@ -16,7 +16,7 @@ description: "How much of our understanding of accountability survives on the as
 
 source: Substack
 
-External\_url: https\://aaminou.substack.com/p/who-gets-to-be-a-person-part-2?r=9lgzk3\&utm\_campaign=post-expanded-share\&utm\_medium=web
+External_url: https\://aaminou.substack.com/p/who-gets-to-be-a-person-part-2?r=9lgzk3\&utm\_campaign=post-expanded-share\&utm\_medium=web
 
 art: /assets/river.svg
 
